@@ -26,7 +26,7 @@ class Footer extends HTMLElement {
       </style>
       <footer>
        <div class="regua_logos">
-          <img src="http://audioguia.com.br/images/regua_MCI_colorida.png" width="1100"
+          <img src="https://www.audioguia.com.br/images/regua_MCI_colorida.png" width="1100"
                height="50"
                alt="barra de logotipos">
         </div>
